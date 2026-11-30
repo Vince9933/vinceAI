@@ -16,6 +16,12 @@
 
 [Motionsites 技法索引](https://github.com/Motionsites-AI/claude-skill/blob/faa30d512e3973e58675c72101a7ef42ed37ae83/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/techniques/INDEX.md)
 
+## 段落如何接起来
+
+- 真人开场提出问题，先切一段能说明当前论点的实拍、录屏或原文。出现多个问题时，可用简短章标帮助观众定位。
+- 用同一个图解承载多步说明，随口播逐项点亮、放大对应局部或补一个步骤。真实画面插入后，可以回到刚才那张图接着讲。
+- 人物画中画保留头肩和上半身，放在主素材的安全区。界面、引文或数字需要完整阅读时，可暂时把画面留给资料。
+
 ## 封面
 
 做双画幅封面时读 [封面设计](cover-design.md)。
